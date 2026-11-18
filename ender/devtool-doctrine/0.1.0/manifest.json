@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "ender/devtool-doctrine",
+  "version": "0.1.0",
+  "description": "Collecteur SQL optionnel ; appliquer ender/devtool auparavant.",
+  "requires": {
+    "ender/devtool-doctrine": "^0.1"
+  },
+  "configuration": [
+    {
+      "path": [
+        "modules",
+        "GalacticShrine\\Ender\\DevToolDoctrine\\DoctrineModule"
+      ],
+      "value": {
+        "dev": true
+      }
+    },
+    {
+      "path": [
+        "environments",
+        "dev",
+        "parameters",
+        "doctrine",
+        "middlewares"
+      ],
+      "mode": "append",
+      "value": "GalacticShrine\\Ender\\DevToolDoctrine\\QueryMiddleware"
+    }
+  ],
+  "files": {}
+}

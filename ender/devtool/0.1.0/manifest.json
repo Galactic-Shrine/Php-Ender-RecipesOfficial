@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "name": "ender/devtool",
+  "version": "0.1.0",
+  "description": "Active DevTool en développement local, avec stockage partagé et barre HTML.",
+  "requires": {
+    "ender/devtool": "^0.1"
+  },
+  "configuration": [
+    {
+      "path": [
+        "modules",
+        "GalacticShrine\\Ender\\DevTool\\DevToolModule"
+      ],
+      "value": {
+        "dev": true
+      }
+    },
+    {
+      "path": [
+        "environments",
+        "dev",
+        "parameters",
+        "devtool"
+      ],
+      "value": {
+        "enabled": true,
+        "toolbar": true,
+        "path": "/_devtool",
+        "max_profiles": 20,
+        "lifetime": 86400
+      }
+    }
+  ],
+  "files": {}
+}
